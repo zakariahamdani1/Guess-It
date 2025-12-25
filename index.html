@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess The Number</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Guess The Number</h1>
+
+        <div class="input-group">
+            <label for="input" id="lable">Guess a number between 1 and 30( 5 chances left):</label>
+            <input type="text" id="input" placeholder="Enter your number">
+        </div>
+
+        <div class="select-levels">
+            <button id="btn" type="submit">Test my guess</button>
+            <select name="levels" id="levels">
+                <option value="" disabled selected>Choose level</option>
+                <option value="Easy">Easy</option>
+                <option value="Normal">Normal</option>
+                <option value="Hard">Hard</option>
+            </select>
+        </div>
+
+        <div class="messages">
+            <h2>Hint information:</h2>
+            <textarea id="log" readonly></textarea>
+            <button id="resetBtn">Reset</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
